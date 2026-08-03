@@ -18,7 +18,7 @@
    "rev": "84f5e3701fe8a8d09a74e04423ecc087cca53e48",
    "name": "oatp",
    "manifestFile": "lake-manifest.json",
-   "inputRev": "84f5e37",
+   "inputRev": "v0.2.0",
    "inherited": false,
    "configFile": "lakefile.lean"},
   {"url": "https://github.com/jonaprieto/lean-termcolor.git",
