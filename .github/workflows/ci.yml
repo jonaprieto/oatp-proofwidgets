@@ -38,8 +38,12 @@ jobs:
         run: lake exe tests
       - name: Run demo
         run: lake exe demo
-      - name: Audit proof axioms
-        run: python3 scripts/check-axioms.py
-      - name: Lean style
-        run: python3 scripts/style-check.py
+      - uses: jonaprieto/precommit-lean/.github/actions/precommit@v0.1.1
+        with:
+          token: ${{ secrets.ECOSYSTEM_READ_TOKEN || github.token }}
+          skip: lean-axioms
+      - uses: jonaprieto/precommit-lean/.github/actions/precommit@v0.1.1
+        with:
+          token: ${{ secrets.ECOSYSTEM_READ_TOKEN || github.token }}
+          hooks: lean-axioms
       - run: git diff --check
