@@ -7,8 +7,6 @@
 Optional ProofWidgets4 views for [`oatp`](https://github.com/jonaprieto/oatp) goal snapshots and
 proof-search events.
 
-Version: `v0.1.1`
-
 ## Install
 
 ```lean
