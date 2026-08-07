@@ -38,11 +38,11 @@ jobs:
         run: lake exe tests
       - name: Run demo
         run: lake exe demo
-      - uses: jonaprieto/precommit-lean/.github/actions/precommit@v0.1.2
+      - uses: jonaprieto/precommit-lean/.github/actions/precommit@v0.1.3
         with:
           token: ${{ secrets.ECOSYSTEM_READ_TOKEN }}
           skip: lean-axioms
-      - uses: jonaprieto/precommit-lean/.github/actions/precommit@v0.1.2
+      - uses: jonaprieto/precommit-lean/.github/actions/precommit@v0.1.3
         with:
           token: ${{ secrets.ECOSYSTEM_READ_TOKEN }}
           hooks: lean-axioms
