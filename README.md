@@ -1,21 +1,19 @@
 # oatp-proofwidgets
 
 [![CI](https://github.com/jonaprieto/oatp-proofwidgets/actions/workflows/ci.yml/badge.svg)](https://github.com/jonaprieto/oatp-proofwidgets/actions/workflows/ci.yml)
-[![Lean 4](https://img.shields.io/badge/Lean-v4.32.1-blue)](lean-toolchain)
+[![Lean 4](https://img.shields.io/badge/Lean%204-library-5f5f5f)](lean-toolchain)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green)](LICENSE)
 
-Optional ProofWidgets4 views for [OATP](https://github.com/jonaprieto/oatp)
-goal snapshots and proof-search events.
+Optional ProofWidgets4 views for [`oatp`](https://github.com/jonaprieto/oatp) goal snapshots and
+proof-search events.
+
+Version: `v0.1.1`
 
 ## Install
 
-This package is optional: applications that only need OATP's pure model,
-terminal output, or process/HTTP backends do not install it.
-
 ```lean
-require "oatp-proofwidgets" from git
-  "https://github.com/jonaprieto/oatp-proofwidgets.git"
-  @ "v0.1.0"
+require oatp-proofwidgets from git
+  "https://github.com/jonaprieto/oatp-proofwidgets.git" @ "v0.1.1"
 ```
 
 ## Quick start
@@ -32,21 +30,15 @@ open OATP
 }
 ```
 
-The renderer is pure: it converts OATP data into `ProofWidgets.Html`. It does
-not run a prover, contact SystemOnTPTP, or duplicate terminal rendering.
+The renderer returns `ProofWidgets.Html`. It does not run provers or perform terminal IO.
 
-## Development
+## Build
 
 ```sh
 lake build OATPProofWidgets OATPProofWidgets.Properties demo tests
 lake exe demo
 lake exe tests
-pre-commit run --all-files
 ```
-
-The optional package follows OATP's pinned dependency and separate-properties
-conventions. CI runs all builds, tests, style checks, and the axiom audit on
-every push and pull request.
 
 ## License
 
