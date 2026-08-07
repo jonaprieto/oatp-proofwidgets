@@ -41,8 +41,7 @@ not run a prover, contact SystemOnTPTP, or duplicate terminal rendering.
 lake build OATPProofWidgets OATPProofWidgets.Properties demo tests
 lake exe demo
 lake exe tests
-python3 scripts/style-check.py
-python3 scripts/check-axioms.py
+pre-commit run --all-files
 ```
 
 The optional package follows OATP's pinned dependency and separate-properties
