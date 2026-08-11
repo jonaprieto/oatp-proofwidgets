@@ -11,7 +11,7 @@ proof-search events.
 
 ```lean
 require oatp-proofwidgets from git
-  "https://github.com/jonaprieto/oatp-proofwidgets.git" @ "v0.1.1"
+  "https://github.com/jonaprieto/oatp-proofwidgets.git" @ "v0.1.2"
 ```
 
 ## Quick start
