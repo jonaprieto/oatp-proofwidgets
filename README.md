@@ -1,7 +1,9 @@
 # oatp-proofwidgets
 
 [![CI](https://github.com/jonaprieto/oatp-proofwidgets/actions/workflows/ci.yml/badge.svg)](https://github.com/jonaprieto/oatp-proofwidgets/actions/workflows/ci.yml)
-[![Lean 4](https://img.shields.io/badge/Lean%204-library-5f5f5f)](lean-toolchain)
+[![Release](https://img.shields.io/github/v/release/jonaprieto/oatp-proofwidgets?display_name=tag&sort=semver)](https://github.com/jonaprieto/oatp-proofwidgets/releases)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.33.0-6f42c1)](lean-toolchain)
+[![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-4c8bf5)](https://jonaprieto.github.io/oatp-proofwidgets/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green)](LICENSE)
 
 Optional ProofWidgets4 views for [`oatp`](https://github.com/jonaprieto/oatp) goal snapshots and
@@ -11,7 +13,7 @@ proof-search events.
 
 ```lean
 require oatp-proofwidgets from git
-  "https://github.com/jonaprieto/oatp-proofwidgets.git" @ "v0.1.2"
+  "https://github.com/jonaprieto/oatp-proofwidgets.git" @ "v0.1.3"
 ```
 
 ## Quick start

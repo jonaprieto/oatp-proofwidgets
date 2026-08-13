@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 — 2026-08-12
+
+- Adopt Lean v4.33.0, ProofWidgets v0.0.108, and precommit-lean v0.1.5.
+
 ## 0.1.2
 
 - Consume OATP `v0.6.0`, including its published spec-driven REPL stack.
