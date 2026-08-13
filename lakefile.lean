@@ -2,12 +2,12 @@ import Lake
 open Lake DSL
 
 package «oatp-proofwidgets» where
-  version := v!"0.1.4"
+  version := v!"0.1.5"
   leanOptions := #[⟨`autoImplicit, false⟩, ⟨`relaxedAutoImplicit, false⟩]
 
 require oatp from git
   "https://github.com/jonaprieto/oatp.git"
-  @ "v0.7.6"
+  @ "v0.7.7"
 
 require "leanprover-community" / "proofwidgets" @ git "v0.0.108"
 
