@@ -7,7 +7,7 @@ package «oatp-proofwidgets» where
 
 require oatp from git
   "https://github.com/jonaprieto/oatp.git"
-  @ "v0.6.0"
+  @ "v0.7.1"
 
 require "leanprover-community" / "proofwidgets" @ git "v0.0.105"
 
