@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.4 — 2026-08-13
+
+- Add the standard review guidance to the README.
+- Pin the newest released OATP dependency.
+
 ## 0.1.3 — 2026-08-12
 
 - Adopt Lean v4.33.0, ProofWidgets v0.0.108, and precommit-lean v0.1.6.
