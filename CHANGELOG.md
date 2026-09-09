@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8 — 2026-09-09
+
+- Refresh OATP and document the contribution policy and package problem.
+
 ## 0.1.7 — 2026-09-09
 
 - Refresh the OATP dependency after its public README release.
