@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7 — 2026-09-09
+
+- Refresh the OATP dependency after its public README release.
+
 ## 0.1.6 — 2026-09-08
 
 - Refresh OATP for the Lean 4.33.1 ecosystem releases.
