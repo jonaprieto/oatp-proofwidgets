@@ -9,6 +9,11 @@
 Optional ProofWidgets4 views for [`oatp`](https://github.com/jonaprieto/oatp) goal snapshots and
 proof-search events.
 
+## Problem
+
+Interactive OATP views are useful during proof search, but ProofWidgets should remain optional for
+consumers that only need the core package.
+
 ## Development
 
 This project is maintained by its author with AI-assisted development tools.
