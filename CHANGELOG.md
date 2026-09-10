@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9 — 2026-09-09
+
+- Refresh OATP to v0.7.11, including the TPTP v0.5.8 parser fixes.
+
 ## 0.1.8 — 2026-09-09
 
 - Refresh OATP and document the contribution policy and package problem.
