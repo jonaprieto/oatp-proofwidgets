@@ -26,21 +26,24 @@ def elementWith
     (tag : String)
     (attributes : List (String × Json))
     (children : List Html)
-    : Html :=
+    : Html
+    :=
   .element tag attributes.toArray children.toArray
 
 private
 def element
     (tag : String)
     (children : List Html)
-    : Html :=
+    : Html
+    :=
   elementWith tag [] children
 
 private def text (value : String) : Html := .text value
 
 def goalText
     (snapshot : GoalSnapshot)
-    : String :=
+    : String
+    :=
   let context := String.intercalate "\n" (snapshot.context.toList.map ("  " ++ ·))
   if context.isEmpty then
     s!"{snapshot.title}\n⊢ {snapshot.target}"
@@ -49,7 +52,8 @@ def goalText
 
 def goalHtml
     (snapshot : GoalSnapshot)
-    : Html :=
+    : Html
+    :=
   element "section" [
     element "h3" [text snapshot.title],
     elementWith "pre" [("className", .str "oatp-goal")] [text (goalText snapshot)]
