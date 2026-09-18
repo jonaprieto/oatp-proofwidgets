@@ -21,29 +21,43 @@ namespace OATPProofWidgets
 open OATP
 open _root_.Lean _root_.ProofWidgets
 
-private def elementWith (tag : String) (attributes : List (String × Json))
-    (children : List Html) : Html :=
+private
+def elementWith
+    (tag : String)
+    (attributes : List (String × Json))
+    (children : List Html)
+    : Html :=
   .element tag attributes.toArray children.toArray
 
-private def element (tag : String) (children : List Html) : Html :=
+private
+def element
+    (tag : String)
+    (children : List Html)
+    : Html :=
   elementWith tag [] children
 
 private def text (value : String) : Html := .text value
 
-def goalText (snapshot : GoalSnapshot) : String :=
+def goalText
+    (snapshot : GoalSnapshot)
+    : String :=
   let context := String.intercalate "\n" (snapshot.context.toList.map ("  " ++ ·))
   if context.isEmpty then
     s!"{snapshot.title}\n⊢ {snapshot.target}"
   else
     s!"{snapshot.title}\n{context}\n⊢ {snapshot.target}"
 
-def goalHtml (snapshot : GoalSnapshot) : Html :=
+def goalHtml
+    (snapshot : GoalSnapshot)
+    : Html :=
   element "section" [
     element "h3" [text snapshot.title],
     elementWith "pre" [("className", .str "oatp-goal")] [text (goalText snapshot)]
   ]
 
-def eventHtml : SearchEvent → Html
+def eventHtml
+    : SearchEvent →
+      Html
   | .goal snapshot => goalHtml snapshot
   | .attempt attempt =>
       element "p" [text s!"{attempt.tactic}: {attempt.outcome} ({attempt.elapsedMs} ms)"]
