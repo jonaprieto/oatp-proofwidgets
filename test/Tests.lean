@@ -8,7 +8,9 @@ import OATPProofWidgets
 
 open OATP
 
-def main : IO UInt32 := do
+def main
+    : IO UInt32
+    := do
   let rendered := OATPProofWidgets.goalText {
     title := "demo"
     context := #["h : p"]

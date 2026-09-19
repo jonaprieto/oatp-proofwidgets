@@ -14,6 +14,8 @@ open OATP
   target := "a ≤ c"
 }
 
-def main : IO UInt32 := do
+def main
+    : IO UInt32
+    := do
   IO.println "OATP ProofWidgets demo compiled; open this file in the Lean infoview."
   return 0
