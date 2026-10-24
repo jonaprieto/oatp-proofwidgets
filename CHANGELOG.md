@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.10 — 2026-10-24
+
+- Refresh OATP to v0.7.12, which brings Grip v0.4.1 and the refreshed Grip stack.
+- Lay out declarations one binder group per line.
+
 ## 0.1.9 — 2026-09-09
 
 - Refresh OATP to v0.7.11, including the TPTP v0.5.8 parser fixes.
