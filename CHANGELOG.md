@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.11 — 2026-11-20
+
+- Support Lean v4.36.0.
+
 ## 0.1.10 — 2026-10-24
 
 - Refresh OATP to v0.7.12, which brings Grip v0.4.1 and the refreshed Grip stack.
