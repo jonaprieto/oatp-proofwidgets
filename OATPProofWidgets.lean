@@ -19,7 +19,8 @@ TermColor ecosystem and this package does not perform network or prover IO.
 namespace OATPProofWidgets
 
 open OATP
-open _root_.Lean _root_.ProofWidgets
+open _root_.Lean (Json)
+open _root_.ProofWidgets (Html)
 
 private
 def elementWith
