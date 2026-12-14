@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.13 — 2026-12-14
+
+- Refresh oatp to v0.7.16.
+
 ## 0.1.12 — 2026-12-14
 
 - Ship the standard Apache-2.0 license text so GitHub detects it.
